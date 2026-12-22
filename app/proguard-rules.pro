@@ -1,0 +1,8 @@
+-keep class com.opendoc.scanner.core.cv.NativeCvEngine { *; }
+-keep class com.opendoc.scanner.core.model.** { *; }
+-keep class com.opendoc.scanner.navigation.OpenDocRoute** { *; }
+-keep class com.googlecode.tesseract.android.** { *; }
+-keep class org.leptonica.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn javax.xml.**
+-dontwarn com.gemalto.jp2.**
