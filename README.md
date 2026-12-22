@@ -1,10 +1,48 @@
+<p align="center">
+  <img src="docs/images/hero-banner.jpg" alt="OpenDoc Scanner — Offline-First Android Document Scanner & PDF Workstation" width="100%" />
+</p>
+
 # OpenDoc Scanner (`com.opendoc.scanner`)
 
 100% clean-room, offline-first Android document scanner and PDF workstation built with Kotlin, Jetpack Compose (Material 3), CameraX, C++17 NDK Computer Vision (`libopendoc_cv.so`), Apache PDFBox-Android, Tesseract4Android LSTM (bundled `eng` + `ind`), Clean-Room ECMA-376 OOXML exporters, ZXing, and NanoHTTPD Wi-Fi LAN portal.
 
-- Zero watermarks (full-resolution output by default)
-- Zero paywalls, zero subscriptions, zero billing SDKs
-- Zero ads, zero analytics, zero mandatory cloud servers
+- **Zero watermarks** — full-resolution output by default
+- **Zero paywalls** — zero subscriptions, zero billing SDKs
+- **Zero tracking** — zero ads, zero analytics, zero mandatory cloud servers
+
+---
+
+## Interface Preview
+
+Designed with an Editorial Minimalist system ([DESIGN.md](DESIGN.md)) in Warm Paper (Light) and Deep Ink Slate (Dark) Material 3 themes:
+
+<p align="center">
+  <img src="docs/images/app-screens-showcase.jpg" alt="OpenDoc Scanner UI Showcase — Document Library, Live C++17 Edge Scan, and Dark Mode PDF Suite" width="100%" />
+</p>
+
+---
+
+## Key Features
+
+<p align="center">
+  <img src="docs/images/tools-ecosystem.jpg" alt="OpenDoc Scanner Offline Tools Ecosystem" width="100%" />
+</p>
+
+- **Capture & Specialized Modes (`feature:camera`)** — Smart Scan, Batch Scan, ID Cards & Passports (A4 composite), Book Mode (2-page split), Slides/PPT, Whiteboard, Exam Paper cleanup, and Timestamp Camera.
+- **Native C++17 Computer Vision (`core:cv`)** — Auto edge quad detection, perspective warp, glare/shadow filters, Smart Erase inpainting, old photo restoration, and segmentation via `libopendoc_cv.so`.
+- **Full PDF Workstation (`core:pdf`, `feature:pdftools`)** — View & edit, merge, split/extract pages, DPI compression, AES-256 password encrypt/decrypt, e-signatures & stamps, optional user watermarks, long-image stitch, and multi-page collages.
+- **Offline OCR & Office Export (`core:ocr`, `core:office`)** — Bundled Tesseract LSTM (`eng` + `ind`), Table-to-Excel (`.xlsx`/`.csv`), Receipt parser, Formula-to-LaTeX, and clean-room OOXML export (`.docx`, `.xlsx`, `.pptx`).
+- **Local PC Transfer (`core:lan`)** — Built-in NanoHTTPD Wi-Fi LAN portal with QR code and one-time PIN for direct browser downloads on the same network.
+
+---
+
+## Architecture
+
+<p align="center">
+  <img src="docs/images/offline-architecture.jpg" alt="OpenDoc Scanner Modular On-Device Architecture Pipeline" width="100%" />
+</p>
+
+---
 
 ## Quick Build Commands (Windows PowerShell)
 
