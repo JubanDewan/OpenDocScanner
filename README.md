@@ -2,6 +2,10 @@
   <img src="docs/images/hero-banner.jpg" alt="OpenDoc Scanner — Offline-First Android Document Scanner & PDF Workstation" width="100%" />
 </p>
 
+<p align="center">
+  <strong>English</strong> &nbsp;|&nbsp; <a href="README.id.md">Bahasa Indonesia</a>
+</p>
+
 # OpenDoc Scanner (`com.opendoc.scanner`)
 
 100% clean-room, offline-first Android document scanner and PDF workstation built with Kotlin, Jetpack Compose (Material 3), CameraX, C++17 NDK Computer Vision (`libopendoc_cv.so`), Apache PDFBox-Android, Tesseract4Android LSTM (bundled `eng` + `ind`), Clean-Room ECMA-376 OOXML exporters, ZXing, and NanoHTTPD Wi-Fi LAN portal.
@@ -9,6 +13,8 @@
 - **Zero watermarks** — full-resolution output by default
 - **Zero paywalls** — zero subscriptions, zero billing SDKs
 - **Zero tracking** — zero ads, zero analytics, zero mandatory cloud servers
+
+> **Download APK:** Grab the latest signed release from [GitHub Releases](https://github.com/JubanDewan/OpenDocScanner/releases) (Android 8.0+ / API 26, `arm64-v8a` / `armeabi-v7a` / `x86_64`).
 
 ---
 
